@@ -265,3 +265,13 @@ footer {
   background-color: #121212;
   color: white;
 }
+.sort-bar {
+  padding: 0.5rem 1rem;
+  margin-bottom: 1rem;
+}
+.sort-bar select {
+  padding: 0.3rem 0.5rem;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  margin-left: 0.5rem;
+}
